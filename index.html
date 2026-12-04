@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Índice de ejercicios y trabajos de M06 con interfaz estilo Nintendo 3DS XL">
+    <title>A3D2-ClasesM06_LindaBuisanBarros</title>
+    <link rel="stylesheet" href="styleindex.css">
+</head>
+<body>
+
+    <!-- Enlace rápido de accesibilidad para teclado -->
+    <a href="#menu-ejercicios" class="skip-link">Saltar a los ejercicios</a>
+
+    <!-- CARCASA COMPLETA NINTENDO 3DS XL (Blanco Perla y Rosa Pastel) -->
+    <div class="nintendo-3ds">
+
+        <!-- =================================================================
+             MITAD SUPERIOR: CÁMARA, TOPES Y PANTALLA SUPERIOR
+             ================================================================= -->
+        <section class="upper-half" aria-label="Pantalla superior de la consola">
+            <div class="top-hardware-bar" aria-hidden="true">
+                <span class="rubber-bumper"></span>
+                <span class="camera-lens"></span>
+                <span class="rubber-bumper"></span>
+            </div>
+
+            <div class="top-screen-frame">
+                <header class="top-screen">
+                    <!-- Barra de estado superior estilo 3DS -->
+                    <div class="ds-status-bar">
+                        <div class="status-left">
+                            <span class="wifi-pill">Internet</span>
+                            <span>🌸 300</span>
+                        </div>
+                        <div class="status-right">M06 · 3DS XL</div>
+                    </div>
+
+                    <!-- Banner central con textos dinámicos vía CSS puro -->
+                    <div class="top-banner-display">
+                        <div class="banner-icon-box" aria-hidden="true">🎮</div>
+                        <h1>Trabajos de M06</h1>
+                        <p class="banner-subtitle default-msg">Aquí pondré todos los enlaces a mis ejercicios</p>
+                        <p class="banner-subtitle hover-msg msg-secreto" aria-hidden="true">🔢 Jugar al Número secreto · SecretNumber/index.html</p>
+                        <p class="banner-subtitle hover-msg msg-portfolio" aria-hidden="true">💼 Mi PortFolio · Portfolio/index.html</p>
+                        <p class="banner-subtitle hover-msg msg-canvas" aria-hidden="true">🎨 Canvas HTML5 · Próximamente disponible</p>
+                        <p class="banner-subtitle hover-msg msg-dom" aria-hidden="true">🌳 Ejercicios de DOM · Próximamente disponible</p>
+                        <p class="banner-subtitle hover-msg msg-teclado" aria-hidden="true">⌨️ Teclado interactivo · DOM/teclado.html</p>
+                    </div>
+                </header>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             BISAGRA CENTRAL CON LED DE ENCENDIDO
+             ================================================================= -->
+        <div class="hinge-barrel" aria-hidden="true">
+            <div class="hinge-cap left"></div>
+            <div class="hinge-center"></div>
+            <div class="hinge-cap right">
+                <span class="power-led" title="Encendido"></span>
+            </div>
+        </div>
+
+        <!-- =================================================================
+             MITAD INFERIOR: CONTROLES LATERALES + PANTALLA TÁCTIL (MENÚ HOME)
+             ================================================================= -->
+        <div class="lower-half">
+
+            <!-- CONTROLES IZQUIERDOS: Circle Pad y Cruceta -->
+            <div class="controls-left" aria-hidden="true">
+                <div class="circle-pad-well">
+                    <div class="circle-pad"></div>
+                </div>
+
+                <div class="d-pad">
+                    <div class="d-pad-v"></div>
+                    <div class="d-pad-h"></div>
+                    <div class="d-pad-center"></div>
+                </div>
+            </div>
+
+            <!-- COLUMNA CENTRAL: PANTALLA TÁCTIL + SELECT/HOME/START -->
+            <div class="bottom-center-column">
+                <div class="bottom-screen-frame">
+                    <main id="menu-ejercicios" class="bottom-screen">
+
+                        <!-- Barra de herramientas táctil superior de la 3DS -->
+                        <div class="ds-touch-bar" aria-hidden="true">
+                            <span>🏠 Menú HOME</span>
+                            <div class="touch-mini-icons">
+                                <span>✏️</span>
+                                <span>😊</span>
+                                <span>💬</span>
+                                <span>🌐</span>
+                            </div>
+                        </div>
+
+                        <!-- CUADRÍCULA DE APLICACIONES CON TUS ENLACES DE M06 -->
+                        <nav class="app-grid" aria-label="Enlaces a mis ejercicios">
+                            <a href="SecretNumbers/secretnumber.html" class="app-tile tile-secreto" title="Jugar al Número secreto">
+                                <span class="tile-icon" aria-hidden="true">🔢</span>
+                                <span class="tile-label">Secreto</span>
+                            </a>
+
+                            <!-- PortFolio listo para entrar -->
+                            <a href="LindaBuisanBarros_Portili/index.html" class="app-tile tile-portfolio" title="Mi PortFolio">
+                                <span class="tile-icon" aria-hidden="true">💼</span>
+                                <span class="tile-label">PortFolio</span>
+                            </a>
+
+                            <!-- Canvas marcado como Pronto -->
+                            <a href="#menu-ejercicios" class="app-tile tile-canvas is-wip" title="Canvas (Próximamente)">
+                                <span class="wip-tag">Pronto</span>
+                                <span class="tile-icon" aria-hidden="true">🎨</span>
+                                <span class="tile-label">Canvas</span>
+                            </a>
+
+                            <!-- DOM marcado como Pronto -->
+                            <a href="#menu-ejercicios" class="app-tile tile-dom is-wip" title="Ejercicios de DOM (Próximamente)">
+                                <span class="wip-tag">Pronto</span>
+                                <span class="tile-icon" aria-hidden="true">🌳</span>
+                                <span class="tile-label">DOM</span>
+                            </a>
+
+                            <a href="Teclado/teclado.html" class="app-tile tile-teclado" title="Teclado">
+                                <span class="tile-icon" aria-hidden="true">⌨️</span>
+                                <span class="tile-label">Teclado</span>
+                            </a>
+
+                            <!-- Ranuras vacías características del menú de Nintendo 3DS -->
+                            <div class="empty-slot" aria-hidden="true"></div>
+                            <div class="empty-slot" aria-hidden="true"></div>
+                            <div class="empty-slot" aria-hidden="true"></div>
+                        </nav>
+
+                        <!-- Barra inferior táctil -->
+                        <div class="touch-bottom-bar" aria-hidden="true">
+                            <span class="touch-btn">Manual</span>
+                            <span class="touch-btn touch-btn-open">Toca un icono para abrir</span>
+                        </div>
+
+                    </main>
+                </div>
+
+                <!-- Botones físicos SELECT / HOME / START -->
+                <div class="bottom-system-buttons" aria-hidden="true">
+                    <span class="sys-btn">SELECT</span>
+                    <span class="sys-btn">HOME</span>
+                    <span class="sys-btn">START</span>
+                </div>
+            </div>
+
+            <!-- CONTROLES DERECHOS: Botones X / Y / A / B y Power -->
+            <div class="controls-right" aria-hidden="true">
+                <div class="abxy-diamond">
+                    <span class="face-btn btn-x">X</span>
+                    <span class="face-btn btn-y">Y</span>
+                    <span class="face-btn btn-a">A</span>
+                    <span class="face-btn btn-b">B</span>
+                </div>
+
+                <div class="power-btn-round" title="Power">⏻</div>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

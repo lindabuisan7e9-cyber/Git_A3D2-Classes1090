@@ -1,0 +1,188 @@
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    color: #653d4b;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CABECERA Y MENÚ */
+.cabezeramenu {
+    background-color: #653d4b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    
+}
+
+.cabezeramenu h1 {
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+#menuprincipal {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#menuprincipal a {
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+#menuprincipal a:hover {
+    color: #d9cdd5;
+}
+
+/* INTRODUCCIÓN */
+#introduccion-trabajos {
+    background-color: #dcd9df;
+    margin: 8px;
+    padding: 30px;
+}
+
+#introduccion-trabajos h2 {
+    font-size: 30px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+#introduccion-trabajos p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #653d4b;
+    color: white;
+    padding: 10px 14px;
+    text-decoration: none;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* SECCIONES DE PROYECTOS */
+#modelado, #diseno, #escenarios {
+    background-color: #dcd9df;
+    margin: 8px;
+    padding: 25px;
+}
+
+#modelado h2, #diseno h2, #escenarios h2 {
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+#modelado > p, #diseno > p, #escenarios > p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* GALERÍA */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.galeria article {
+    background-color: white;
+    width: 32%;
+    padding: 10px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.galeria h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.galeria article p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+    background-color: #653d4b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin: 8px;
+}
+
+footer h2 {
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: white;
+}
+
+/* TABLETS */
+@media (max-width: 750px) {
+    .cabezeramenu {
+        flex-direction: column;
+    }
+
+    #menuprincipal {
+        justify-content: center;
+    }
+
+    .galeria article {
+        width: 48%;
+    }
+}
+
+/* MÓVILES */
+@media (max-width: 480px) {
+    #introduccion-trabajos, #modelado, #diseno, #escenarios {
+        padding: 18px;
+    }
+
+    .galeria {
+        flex-direction: column;
+    }
+
+    .galeria article {
+        width: 100%;
+    }
+
+    .galeria img {
+        height: 200px;
+    }
+
+    #menuprincipal {
+        justify-content: center;
+        gap: 9px;
+    }
+}

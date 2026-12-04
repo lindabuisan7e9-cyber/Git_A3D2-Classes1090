@@ -1,0 +1,188 @@
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    color: #653d4b;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CABECERA */
+.cabezeramenu {
+    background-color: #653d4b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+   
+}
+
+.cabezeramenu h1 {
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+#menuprincipal {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#menuprincipal a {
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+#menuprincipal a:hover {
+    color: #d9cdd5;
+}
+
+/* PRESENTACIÓN DEL CV */
+#presentacion-cv {
+    background-color: #dcd9df;
+    margin: 8px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.foto-cv {
+    width: 35%;
+}
+
+.foto-cv img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.texto-cv {
+    width: 65%;
+}
+
+.texto-cv h2 {
+    font-size: 32px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.texto-cv h3 {
+    margin-bottom: 12px;
+}
+
+.texto-cv p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #653d4b;
+    color: white;
+    padding: 10px 14px;
+    text-decoration: none;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* SECCIONES */
+#formacion, #conocimientos, #aptitudes {
+    background-color: #dcd9df;
+    margin: 8px;
+    padding: 25px;
+}
+
+#formacion h2, #conocimientos h2, #aptitudes h2 {
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.bloque {
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 12px;
+}
+
+.bloque h3 {
+    margin-bottom: 8px;
+}
+
+.fecha {
+    color: #8b5c6c;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.bloque p, #conocimientos p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+#conocimientos ul, #aptitudes ul {
+    margin-top: 15px;
+    padding-left: 25px;
+}
+
+#conocimientos li, #aptitudes li {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #653d4b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin: 8px;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+footer p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: white;
+}
+
+/* TABLETS Y MÓVILES */
+@media (max-width: 750px) {
+    .cabezeramenu {
+        flex-direction: column;
+    }
+
+    #menuprincipal {
+        justify-content: center;
+    }
+
+    #presentacion-cv {
+        flex-direction: column;
+    }
+
+    .foto-cv, .texto-cv {
+        width: 100%;
+    }
+
+    .foto-cv img {
+        max-height: 350px;
+        object-fit: contain;
+    }
+}
